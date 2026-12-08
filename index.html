@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Cuartito | Pizzería en Talcahuano 937, CABA</title>
+<meta name="description" content="El Cuartito, pizzería porteña en Talcahuano 937, CABA. Carta, horarios, teléfono y cómo llegar.">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#0f4433;--rojo:#b3261e;--muzza:#ffcf4a;--papel:#fbfaf5;--tinta:#1d1a16;--titulo:'Alfa Slab One',Rockwell,Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.wrap{width:min(1080px,100% - 32px);margin:auto}
+h1,h2,h3,.marca{font-family:var(--titulo);font-weight:400;line-height:1.15}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);color:var(--verde);margin-bottom:24px}
+section{padding:64px 0}
+
+header{position:sticky;top:0;z-index:10;background:var(--verde);color:#fff;border-bottom:4px solid var(--muzza);padding:env(safe-area-inset-top) 0 0}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.marca{font-size:1.5rem;text-decoration:none}
+.dir{display:block;font-size:.85rem;opacity:.85}
+.estado{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--tinta);border-radius:99px;padding:5px 14px;font-weight:800;font-size:.85rem}
+.estado::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--rojo)}
+.estado.abierto::before{background:#1c9b4b}
+
+.hero{background:var(--rojo);color:#fff;text-align:center;padding:56px 0 72px}
+.chapa{display:inline-block;background:#12358a;border:3px solid #fff;outline:4px solid #12358a;border-radius:8px;padding:6px 22px;font-weight:800;margin-bottom:28px}
+.hero h1{font-size:clamp(3.2rem,15vw,8rem);text-shadow:4px 5px 0 var(--verde)}
+.hero p{max-width:36ch;margin:20px auto 30px;font-size:1.15rem}
+.botones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;padding:14px 26px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid currentColor;text-align:center}
+.btn-pri{background:var(--muzza);color:var(--tinta);border-color:var(--muzza)}
+.baldosas{height:36px;background:repeating-conic-gradient(var(--verde) 0 25%,var(--papel) 0 50%) 0 0/36px 36px}
+
+.carta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.plato{background:#fff;border:2px solid var(--verde);box-shadow:6px 6px 0 var(--verde);padding:24px;border-radius:4px}
+.plato h3{font-size:1.35rem;color:var(--rojo);margin-bottom:8px}
+
+.confianza{background:var(--verde);color:#fff}
+.confianza h2{color:#fff}
+.puntaje{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:32px}
+.puntaje strong{font-family:var(--titulo);font-weight:400;font-size:4.5rem;line-height:1;color:var(--muzza)}
+.estrellas{color:var(--muzza);font-size:1.3rem;letter-spacing:2px}
+.resenas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+blockquote{background:var(--papel);color:var(--tinta);padding:22px;border-radius:4px}
+blockquote .estrellas{color:#a86b00}
+blockquote footer{margin-top:12px;font-weight:800;font-size:.9rem}
+
+.visita{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.ficha{border-top:6px solid var(--rojo);background:#fff;padding:24px}
+.ficha dt{font-weight:800;color:var(--verde)}
+.ficha dd{margin-bottom:16px}
+.tel{font-size:1.5rem;font-weight:800;white-space:nowrap}
+.ficha .btn{width:100%;margin-top:10px}
+.consejos ul{padding-left:20px}
+.consejos li{margin-bottom:14px}
+.estado{max-width:100%}
+.llegar{font-weight:800;font-size:.9rem}
+[hidden]{display:none!important}
+
+.pie{background:var(--tinta);color:#eee;padding:40px 0 calc(32px + env(safe-area-inset-bottom));text-align:center}
+.pie p{margin-top:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap barra">
+    <div>
+      <a class="marca" href="#inicio">El Cuartito</a>
+      <span class="dir">Talcahuano 937, CABA</span>
+    </div>
+    <span class="estado" id="estado" role="status">Hoy feriado: cerrado · Abre el miércoles a las 12:30 hs</span>
+    <a class="llegar js-maps" href="#visita" target="_blank" rel="noopener">Cómo llegar</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap">
+      <span class="chapa">Talcahuano 937</span>
+      <h1>El Cuartito</h1>
+      <p>Pizza al molde, fugazzeta rellena y barra porteña. Vení con hambre.</p>
+      <div class="botones">
+        <a class="btn btn-pri js-maps" href="#visita" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn js-tel" href="tel:+541148164331">Llamar al local</a>
+        <a class="btn" href="#carta">Ver la carta</a>
+      </div>
+    </div>
+  </div>
+  <div class="baldosas" aria-hidden="true"></div>
+
+  <section id="carta">
+    <div class="wrap">
+      <h2>Lo que sale del horno</h2>
+      <div class="carta" id="productos"></div>
+    </div>
+  </section>
+
+  <section class="confianza">
+    <div class="wrap">
+      <h2>Lo que dicen los que ya fueron</h2>
+      <div class="puntaje">
+        <strong>4.5</strong>
+        <div>
+          <div class="estrellas" aria-label="Calificación 4.5 de 5">★★★★★</div>
+          <div>Más de 41.200 reseñas en Google Maps</div>
+        </div>
+      </div>
+      <div class="resenas" id="resenas"></div>
+    </div>
+  </section>
+
+  <section id="visita">
+    <div class="wrap">
+      <h2>Vení a visitarnos</h2>
+      <div class="visita">
+        <div class="ficha">
+          <dl>
+            <dt>Dirección</dt>
+            <dd id="direccion">Talcahuano 937, CABA</dd>
+            <dt>Teléfono</dt>
+            <dd><a class="tel js-tel" id="telefono" href="tel:+541148164331">011 4816-4331</a></dd>
+            <dt>Horarios</dt>
+            <dd id="horario">Hoy feriado: cerrado · Abre el miércoles a las 12:30 hs</dd>
+          </dl>
+          <a class="btn btn-pri js-maps" href="#visita" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <a class="btn" id="btnLlamar" href="tel:+541148164331">Llamar al local</a>
+          <a class="btn" id="whatsapp" target="_blank" rel="noopener" hidden>Escribir por WhatsApp</a>
+          <a class="btn" id="catalogo" target="_blank" rel="noopener" hidden>Ver catálogo de WhatsApp</a>
+        </div>
+        <div class="consejos">
+          <ul>
+            <li><strong>Andá temprano.</strong> En horas pico se arman filas largas.</li>
+            <li><strong>Probá la barra.</strong> Comer parado es una buena forma de evitar la espera.</li>
+            <li><strong>Confirmá antes de ir.</strong> Los días y horarios nocturnos conviene consultarlos por teléfono.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="baldosas" aria-hidden="true"></div>
+<footer class="pie">
+  <div class="wrap">
+    <div class="marca">El Cuartito</div>
+    <p>Talcahuano 937, CABA</p>
+    <p><a class="js-tel" id="telPie" href="tel:+541148164331">011 4816-4331</a></p>
+    <p><a href="#carta">Carta</a> &nbsp; <a href="#visita">Horarios y ubicación</a> &nbsp; <a class="js-maps" href="#visita" target="_blank" rel="noopener">Google Maps</a></p>
+    <p><small>© <span id="anio"></span> El Cuartito. Propuesta web.</small></p>
+  </div>
+</footer>
+
+<script>
+const CONFIG = {
+  nombreLocal: "El Cuartito",
+  direccion: "Talcahuano 937, CABA",
+  telefono: "+541148164331",
+  telefonoVisible: "011 4816-4331",
+  whatsapp: "", // Dejar vacío hasta contar con número de WhatsApp activo
+  catalogoWhatsAppUrl: "",
+  horarios: {
+    texto: "Hoy feriado: cerrado · Abre el miércoles a las 12:30 hs",
+    apertura: 12.5,
+    cierre: 24.0,
+    feriadoCerrado: true,
+    proximaApertura: "Miércoles a las 12:30 hs"
+  },
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=El+Cuartito+Talcahuano+937+Buenos+Aires",
+  productos: [
+    { id: "fugazzeta", nombre: "Fugazzeta Rellena", desc: "Abundante queso y cebolla al estilo clásico porteño, uno de los grandes emblemas de la casa." },
+    { id: "muzza-barra", nombre: "Pizza al Molde y Barra", desc: "Porciones generosas y tradicionales, ideales para disfrutar en la barra o en el salón." },
+    { id: "variedades", nombre: "Clásicas y Especiales", desc: "Grandes clásicos como muzzarella, jamón y morrones, napolitana y roquefort con masa esponjosa." },
+    { id: "visita-rapida", nombre: "Consejos de Visita", desc: "Ideal ir temprano para evitar largas filas en horas pico o aprovechar la barra." }
+  ],
+  resenasReales: [
+    {
+      autor: "Visitante en Google Maps",
+      estrellas: "★★★★★",
+      texto: "La fugazzeta rellena es espectacular por la cantidad de queso. Un clásico que nunca falla."
+    },
+    {
+      autor: "Cliente Frecuente",
+      estrellas: "★★★★★",
+      texto: "Comer parado en la barra es un gran tip para evitar la fila y disfrutar al toque de una pizza increíble."
+    },
+    {
+      autor: "Comensal Porteño",
+      estrellas: "★★★★★",
+      texto: "Mística pura, mozos de toda la vida y pizzas abundantes. Imperdible en Buenos Aires."
+    }
+  ]
+};
+
+// Día al que corresponde el aviso de feriado
+const FERIADO_FECHA = "2026-12-08";
+
+const $ = id => document.getElementById(id);
+
+function crear(tag, texto, clase) {
+  const el = document.createElement(tag);
+  el.textContent = texto;
+  if (clase) el.className = clase;
+  return el;
+}
+
+CONFIG.productos.forEach(p => {
+  const card = crear("article", "", "plato");
+  card.id = p.id;
+  card.append(crear("h3", p.nombre), crear("p", p.desc));
+  $("productos").append(card);
+});
+
+CONFIG.resenasReales.forEach(r => {
+  const q = crear("blockquote", "");
+  q.append(crear("div", r.estrellas, "estrellas"), crear("p", r.texto), crear("footer", r.autor));
+  $("resenas").append(q);
+});
+
+$("direccion").textContent = CONFIG.direccion;
+$("anio").textContent = new Date().getFullYear();
+document.querySelectorAll(".js-maps").forEach(a => a.href = CONFIG.mapsUrl);
+
+$("telefono").textContent = CONFIG.telefonoVisible;
+$("telPie").textContent = CONFIG.telefonoVisible;
+$("btnLlamar").href = "tel:" + CONFIG.telefono;
+document.querySelectorAll(".js-tel").forEach(a => a.href = "tel:" + CONFIG.telefono);
+
+// Los botones de WhatsApp aparecen solo si hay datos cargados
+const wa = (CONFIG.whatsapp || "").replace(/\D/g, "");
+if (wa) {
+  $("whatsapp").href = "https://wa.me/" + wa + "?text=" + encodeURIComponent("Hola " + CONFIG.nombreLocal + ", quiero hacer una consulta.");
+  $("whatsapp").hidden = false;
+}
+if (CONFIG.catalogoWhatsAppUrl) {
+  $("catalogo").href = CONFIG.catalogoWhatsAppUrl;
+  $("catalogo").hidden = false;
+}
+
+// Estado según la hora de Buenos Aires (no contempla días de cierre ni feriados)
+function actualizarEstado() {
+  const h = CONFIG.horarios;
+  const hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Argentina/Buenos_Aires" }).format(new Date());
+  if (h.feriadoCerrado && hoy <= FERIADO_FECHA) {
+    $("estado").textContent = h.texto;
+    $("estado").classList.remove("abierto");
+    $("horario").textContent = h.texto;
+    return;
+  }
+  $("horario").textContent = "Abre desde las 12:30 hs (consultar días y horarios nocturnos exactos)";
+  const partes = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "America/Argentina/Buenos_Aires",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).formatToParts(new Date());
+  const valor = tipo => Number(partes.find(p => p.type === tipo).value);
+  const hora = valor("hour") + valor("minute") / 60;
+  const { apertura, cierre } = CONFIG.horarios;
+  const abierto = hora >= apertura && hora < cierre;
+  $("estado").textContent = abierto ? "Abierto ahora (estimado)" : "Cerrado ahora (estimado)";
+  $("estado").classList.toggle("abierto", abierto);
+}
+actualizarEstado();
+setInterval(actualizarEstado, 60000);
+</script>
+</body>
+</html>
